@@ -1,0 +1,35 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: adminer:6.3.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # No volumes are mounted on purpose. Adminer is stateless: it is
+    # a single PHP file plus its designs/plugins, all baked into the
+    # image at /var/www/html, and it keeps no database or config of
+    # its own (it logs into a database server the user already runs).
+    # Binding an empty TOS data folder over /var/www/html would hide
+    # adminer.php and the container would serve nothing, so no data
+    # volume is mounted. The entrypoint's only writes are
+    # plugins-enabled/ files (regenerated from ADMINER_PLUGINS on
+    # every start) and the .adminer-init marker, both inside the
+    # container's own writable layer.
+    ports:
+      - "18107:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: line. The image is built FROM php:8.6-alpine with
+    # USER adminer (created with adduser -S in the Dockerfile), so
+    # the server already runs unprivileged by design.
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8080/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18107
+    protocol: http

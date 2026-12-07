@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Adminer TOS 7 Docker application.
+# File name MUST be: adminer.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer 是一款浓缩在单个 PHP 文件中的数据库管理工具，适用于您的 TerraMaster NAS。可在浏览器中管理 MySQL、MariaDB、PostgreSQL、SQLite、MS SQL、Oracle 等数据库。基于 Docker Hub 上的官方 Adminer Docker 镜像打包（Apache License 2.0 或 GPL 2.0）。不包含数据库服务器——请连接到您已在运行的服务器，并使用该服务器的凭据登录；Adminer 本身没有登录账号。"
+
+[zh-hk]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer 是一款濃縮在單個 PHP 檔案中的資料庫管理工具，適用於您的 TerraMaster NAS。可在瀏覽器中管理 MySQL、MariaDB、PostgreSQL、SQLite、MS SQL、Oracle 等資料庫。基於 Docker Hub 上的官方 Adminer Docker 映像打包（Apache License 2.0 或 GPL 2.0）。不包含資料庫伺服器——請連接到您已在運行的伺服器，並使用該伺服器的憑證登入；Adminer 本身沒有登入帳號。"
+
+[en-us]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[ko-kr]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer는 단일 PHP 파일로 된 데이터베이스 관리 도구로, TerraMaster NAS용입니다. 브라우저에서 MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle 등의 데이터베이스를 관리하세요. Docker Hub의 공식 Adminer Docker 이미지(Apache License 2.0 또는 GPL 2.0)를 기반으로 패키징되었습니다. 데이터베이스 서버는 포함되어 있지 않습니다. 이미 실행 중인 서버에 연결해 해당 서버의 계정으로 로그인하세요. Adminer 자체에는 로그인이 없습니다."
+
+[ja-jp]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer は1つの PHP ファイルに収まったデータベース管理ツールで、TerraMaster NAS 向けです。ブラウザから MySQL、MariaDB、PostgreSQL、SQLite、MS SQL、Oracle などのデータベースを管理できます。Docker Hub の公式 Adminer Docker イメージ（Apache License 2.0 または GPL 2.0）を基にパッケージ化しました。データベースサーバー自体は含まれていません。既に運用中のサーバーに接続し、そのサーバーの認証情報でサインインしてください。Adminer 自体にログインはありません。"
+
+[de-de]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer ist ein Datenbankverwaltungswerkzeug in einer einzigen PHP-Datei für Ihr TerraMaster NAS. Verwalten Sie MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle und andere Datenbanken über den Browser. Paketiert aus dem offiziellen Adminer-Docker-Image auf Docker Hub (Apache License 2.0 oder GPL 2.0). Es ist kein Datenbankserver enthalten — verbinden Sie sich mit einem Server, den Sie bereits betreiben, und melden Sie sich mit dessen Zugangsdaten an; Adminer selbst hat keine Anmeldung."
+
+[fr-fr]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer est un outil de gestion de bases de données en un seul fichier PHP pour votre NAS TerraMaster. Gérez MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle et d'autres bases de données depuis votre navigateur. Package créé à partir de l'image Docker officielle Adminer sur Docker Hub (Apache License 2.0 ou GPL 2.0). Aucun serveur de base de données n'est inclus : connectez-vous à un serveur que vous exploitez déjà avec ses identifiants ; Adminer lui-même n'a pas de connexion."
+
+[it-it]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer è uno strumento di gestione di database in un singolo file PHP per il tuo NAS TerraMaster. Gestisci MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle e altri database dal browser. Pacchetto basato sull'immagine Docker ufficiale di Adminer su Docker Hub (Apache License 2.0 o GPL 2.0). Nessun server di database incluso: collegati a un server che già gestisci e accedi con le sue credenziali; Adminer non ha un proprio login."
+
+[es-es]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer es una herramienta de gestión de bases de datos en un solo archivo PHP para tu NAS TerraMaster. Gestiona MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle y otras bases de datos desde el navegador. Empaquetado desde la imagen Docker oficial de Adminer en Docker Hub (Apache License 2.0 o GPL 2.0). No incluye ningún servidor de bases de datos: conéctate a un servidor que ya tengas en marcha e inicia sesión con sus credenciales; Adminer no tiene inicio de sesión propio."
+
+[hu-hu]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Az Adminer egyetlen PHP-fájlba sűrített adatbázis-kezelő eszköz TerraMaster NAS eszközökhöz. Böngészőből kezelheti MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle és más adatbázisait. A Docker Hub hivatalos Adminer Docker-képe (Apache License 2.0 vagy GPL 2.0) alapján csomagolva. Adatbázis-kiszolgálót nem tartalmaz: csatlakozzon egy már futó kiszolgálóhoz, és annak hitelesítő adataival jelentkezzen be; magának az Adminernek nincs bejelentkezése."
+
+[pl-pl]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer to narzędzie do zarządzania bazami danych w jednym pliku PHP dla Twojego NAS TerraMaster. Zarządzaj bazami MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle i innymi z poziomu przeglądarki. Spakowano na podstawie oficjalnego obrazu Docker Adminer z Docker Hub (Apache License 2.0 lub GPL 2.0). Nie zawiera serwera baz danych — połącz się z serwerem, który już działa, i zaloguj się jego danymi; sam Adminer nie ma logowania."
+
+[tr-tr]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer, TerraMaster NAS'ınız için tek bir PHP dosyasında veritabanı yönetim aracıdır. MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle ve diğer veritabanlarını tarayıcıdan yönetin. Docker Hub'daki resmi Adminer Docker görüntüsünden (Apache License 2.0 veya GPL 2.0) paketlenmiştir. Veritabanı sunucusu içermez: zaten çalıştırdığınız bir sunucuya bağlanın ve o sunucunun kimlik bilgileriyle oturum açın; Adminer'ın kendisinde oturum açma yoktur."
+
+[ru-ru]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer — это инструмент управления базами данных в одном PHP-файле для вашего NAS TerraMaster. Управляйте MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle и другими базами данных из браузера. Пакет собран из официального Docker-образа Adminer на Docker Hub (Apache License 2.0 или GPL 2.0). Сервер баз данных не включён: подключитесь к серверу, который у вас уже работает, и войдите с его учётными данными; у самого Adminer входа нет."
+
+[pt-pt]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "O Adminer é uma ferramenta de gestão de bases de dados num único ficheiro PHP para o seu NAS TerraMaster. Gira MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle e outras bases de dados a partir do navegador. Empacotado a partir da imagem Docker oficial do Adminer no Docker Hub (Apache License 2.0 ou GPL 2.0). Não inclui nenhum servidor de bases de dados: ligue-se a um servidor que já tenha em execução e inicie sessão com as credenciais desse servidor; o Adminer não tem início de sessão próprio."
+
+[cs-cz]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[da-dk]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[nl-nl]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[nb-no]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[sv-se]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[el-gr]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[ro-ro]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[th-th]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[vi-vn]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[id-id]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[ar-sa]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."
+
+[he-il]
+name = "Adminer"
+auth = "__PUBLISHER__"
+descript = "Adminer is a database management tool in a single PHP file for your TerraMaster NAS. Manage MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle and other databases from your browser. Packaged from the official Adminer Docker image on Docker Hub (Apache License 2.0 or GPL 2.0). No database server is included — connect to a server you already run and sign in with that server's credentials; Adminer itself has no login."

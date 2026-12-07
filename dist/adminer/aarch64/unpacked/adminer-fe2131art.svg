@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="#0e7490"/>
+  <!-- Original database-cylinder motif (drawn for this package; not the upstream logo) -->
+  <ellipse cx="256" cy="168" rx="128" ry="40" fill="#ffffff"/>
+  <path d="M128 168 L128 344 A128 40 0 0 0 384 344 L384 168 A128 40 0 0 1 128 168 Z" fill="#a5f3fc"/>
+  <ellipse cx="256" cy="344" rx="128" ry="40" fill="#e0f2fe"/>
+  <path d="M128 232 A128 40 0 0 0 384 232 L384 280 A128 40 0 0 1 128 280 Z" fill="#ffffff" opacity="0.55"/>
+</svg>
