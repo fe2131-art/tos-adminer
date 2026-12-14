@@ -4,6 +4,8 @@ services:
   __APP_ID__:
     image: adminer:6.3.1
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as adminer.
+    user: "100:101"
     restart: unless-stopped
     # No volumes are mounted on purpose. Adminer is stateless: it is
     # a single PHP file plus its designs/plugins, all baked into the
@@ -19,7 +21,7 @@ services:
       - "18107:8080"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: line. The image is built FROM php:8.6-alpine with
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field). The image is built FROM php:8.6-alpine with
     # USER adminer (created with adduser -S in the Dockerfile), so
     # the server already runs unprivileged by design.
     healthcheck:
